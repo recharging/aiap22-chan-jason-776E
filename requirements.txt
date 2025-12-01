@@ -1,381 +1,138 @@
-# This file may be used to create an environment using:
-# $ conda create --name <env> --file <this file>
-# platform: linux-64
-# created-by: conda 25.11.0
-_libgcc_mutex=0.1=main
-_openmp_mutex=5.1=1_gnu
-absl-py=2.1.0=py312h06a4308_0
-alsa-lib=1.2.14=h5eee18b_0
-anyio=4.10.0=py312h06a4308_0
-aom=3.12.1=h7934f7d_0
-argon2-cffi=21.3.0=pyhd3eb1b0_0
-argon2-cffi-bindings=25.1.0=py312hee96239_0
-asttokens=3.0.0=py312h06a4308_0
-astunparse=1.6.3=py_0
-async-lru=2.0.5=py312h06a4308_0
-attrs=25.4.0=py312h06a4308_2
-babel=2.17.0=py312h06a4308_0
-beautifulsoup4=4.14.2=py312h06a4308_0
-binutils=2.44=hc03a8fd_2
-binutils_impl_linux-64=2.44=h4b9a079_2
-binutils_linux-64=2.44=hc03a8fd_2
-blas=1.0=mkl
-bleach=6.3.0=py312h06a4308_0
-bottleneck=1.4.2=py312haa0f9ac_1
-brotlicffi=1.1.0.0=py312hbdd6827_0
-bzip2=1.0.8=h5eee18b_6
-c-ares=1.34.5=hef5626c_0
-c-compiler=1.11.0=h9722593_0
-ca-certificates=2025.11.12=hbd8a1cb_0
-cairo=1.18.4=h44eff21_0
-certifi=2025.11.12=py312h06a4308_0
-cffi=2.0.0=py312h4eded50_1
-charset-normalizer=3.4.4=py312h06a4308_0
-comm=0.2.3=py312h06a4308_0
-contourpy=1.3.3=py312hdb19cb5_0
-cuda-cccl_linux-64=12.8.90=h06a4308_1
-cuda-command-line-tools=12.8.1=h06a4308_0
-cuda-compiler=12.8.1=h43f7919_1
-cuda-crt-dev_linux-64=12.8.93=h06a4308_3
-cuda-crt-tools=12.8.93=h06a4308_3
-cuda-cudart=12.8.90=hbdd6827_0
-cuda-cudart-dev=12.8.90=hbdd6827_0
-cuda-cudart-dev_linux-64=12.8.90=hd1a145a_0
-cuda-cudart-static=12.8.90=hbdd6827_0
-cuda-cudart-static_linux-64=12.8.90=hd1a145a_0
-cuda-cudart_linux-64=12.8.90=hd1a145a_0
-cuda-cuobjdump=12.8.90=h5b7f43c_1
-cuda-cupti=12.8.90=hbdd6827_1
-cuda-cupti-dev=12.8.90=hbdd6827_1
-cuda-cuxxfilt=12.8.90=h5b7f43c_1
-cuda-driver-dev=12.8.90=hbdd6827_0
-cuda-driver-dev_linux-64=12.8.90=hd1a145a_0
-cuda-gdb=12.8.90=ha410205_1
-cuda-libraries=12.8.1=h06a4308_0
-cuda-libraries-dev=12.8.1=h06a4308_0
-cuda-nsight=12.8.90=h6061065_1
-cuda-nvcc=12.8.93=h02f8991_2
-cuda-nvcc-dev_linux-64=12.8.93=he2511ca_3
-cuda-nvcc-impl=12.8.93=hd1a145a_3
-cuda-nvcc-tools=12.8.93=hbdd6827_3
-cuda-nvcc_linux-64=12.8.93=h2f703a9_2
-cuda-nvdisasm=12.8.90=h5b7f43c_1
-cuda-nvml-dev=12.8.90=h5b7f43c_1
-cuda-nvprof=12.8.90=h5b7f43c_1
-cuda-nvprune=12.8.90=h5b7f43c_1
-cuda-nvrtc=12.8.93=hbdd6827_1
-cuda-nvrtc-dev=12.8.93=hbdd6827_1
-cuda-nvtx=12.8.90=hbdd6827_1
-cuda-nvvm-dev_linux-64=12.8.93=h06a4308_3
-cuda-nvvm-impl=12.8.93=hbdd6827_3
-cuda-nvvm-tools=12.8.93=hbdd6827_3
-cuda-nvvp=12.8.93=h5b7f43c_1
-cuda-opencl=12.8.90=hb6f8877_1
-cuda-opencl-dev=12.8.90=hbdd6827_1
-cuda-profiler-api=12.8.90=h6061065_1
-cuda-sanitizer-api=12.8.93=h5b7f43c_1
-cuda-toolkit=12.8.1=hb982923_0
-cuda-tools=12.8.1=h06a4308_0
-cuda-version=12.8=h30beaf8_3
-cuda-visual-tools=12.8.1=h06a4308_0
-cudnn=9.15.1.9=h4a770f4_0
-cxx-compiler=1.11.0=h2a195f4_0
-cycler=0.11.0=pyhd3eb1b0_0
-cyrus-sasl=2.1.28=h1110e0f_3
-dav1d=1.2.1=h5eee18b_0
-dbus=1.16.2=h5bd4931_0
-debugpy=1.8.16=py312hbdd6827_1
-decorator=5.2.1=py312h06a4308_0
-defusedxml=0.7.1=pyhd3eb1b0_0
-executing=2.2.1=py312h06a4308_0
-expat=2.7.3=h3385a95_0
-flatbuffers=24.3.25=h6a678d5_0
-fontconfig=2.15.0=h2c49b7f_0
-fonttools=4.60.1=py312hee96239_0
-freetype=2.13.3=h4a9f257_0
-fribidi=1.0.10=h7b6447c_0
-gast=0.6.0=pyhd3eb1b0_0
-gcc_impl_linux-64=14.3.0=h4943218_4
-gcc_linux-64=14.3.0=hda73cce_12
-gds-tools=1.13.1.3=h6d59cf1_1
-gettext=0.21.0=hedfda30_2
-giflib=5.2.2=h5eee18b_0
-gmp=6.3.0=h6a678d5_0
-google-pasta=0.2.0=pyhd3eb1b0_0
-graphite2=1.3.14=h295c915_1
-grpcio=1.71.0=py312h6a678d5_0
-gxx_impl_linux-64=14.3.0=he634eba_4
-gxx_linux-64=14.3.0=hca8765c_12
-h11=0.16.0=py312h06a4308_1
-h5py=3.15.1=py312hea18c50_0
-harfbuzz=10.2.0=hdfddeaa_1
-hdf5=1.14.5=h2b7332f_2
-html5lib=1.1=pyhd3eb1b0_0
-httpcore=1.0.9=py312h06a4308_0
-httpx=0.28.1=py312h06a4308_1
-icu=73.1=h6a678d5_0
-idna=3.11=py312h06a4308_0
-intel-openmp=2025.0.0=h06a4308_1171
-ipykernel=6.31.0=py312h7040dfc_0
-ipython=9.7.0=py312h06a4308_0
-ipython_pygments_lexers=1.1.1=py312h06a4308_0
-jansson=2.14=h5eee18b_1
-jedi=0.19.2=py312h06a4308_0
-jinja2=3.1.6=py312h06a4308_0
-joblib=1.5.2=py312h06a4308_0
-jpeg=9f=h5ce9db8_0
-json5=0.12.1=py312h06a4308_0
-jsonschema=4.25.0=py312h06a4308_1
-jsonschema-specifications=2025.9.1=py312h06a4308_0
-jupyter-lsp=2.2.5=py312h06a4308_0
-jupyter_client=8.6.3=py312h06a4308_1
-jupyter_core=5.8.1=py312h06a4308_0
-jupyter_events=0.12.0=py312h06a4308_0
-jupyter_server=2.16.0=py312h06a4308_0
-jupyter_server_terminals=0.5.3=py312h06a4308_0
-jupyterlab=4.4.7=py312h06a4308_0
-jupyterlab_pygments=0.3.0=py312h06a4308_0
-jupyterlab_server=2.28.0=py312h06a4308_0
-keras=3.11.2=py312h1d409f2_0
-kernel-headers_linux-64=4.18.0=h3108a97_1
-kiwisolver=1.4.9=py312h24d9097_0
-lcms2=2.17=heab6991_0
-ld_impl_linux-64=2.44=h153f514_2
-lerc=4.0.0=h6a678d5_0
-libabseil=20250127.0=cxx17_h6a678d5_0
-libavif=1.3.0=h3539ee5_0
-libcublas=12.8.4.1=hbdd6827_1
-libcublas-dev=12.8.4.1=hbdd6827_1
-libcudnn=9.15.1.9=ha36b8be_0
-libcudnn-dev=9.15.1.9=h1079e53_0
-libcufft=11.3.3.83=hbdd6827_1
-libcufft-dev=11.3.3.83=hbdd6827_1
-libcufile=1.13.1.3=h5cefc81_1
-libcufile-dev=1.13.1.3=hbdd6827_1
-libcups=2.4.2=h252cb56_2
-libcurand=10.3.9.90=hbdd6827_1
-libcurand-dev=10.3.9.90=hbdd6827_1
-libcurl=8.16.0=heebcbe5_0
-libcusolver=11.7.3.90=hbdd6827_1
-libcusolver-dev=11.7.3.90=hbdd6827_1
-libcusparse=12.5.8.93=hbdd6827_1
-libcusparse-dev=12.5.8.93=hbdd6827_1
-libdeflate=1.22=h5eee18b_0
-libdrm=2.4.124=h5eee18b_0
-libegl=1.7.0=h5eee18b_2
-libev=4.33=h7f8727e_1
-libevent=2.1.12=hdbd6064_1
-libffi=3.4.4=h6a678d5_1
-libgcc=15.2.0=h69a1729_7
-libgcc-devel_linux-64=14.3.0=he7458c1_104
-libgcc-ng=15.2.0=h166f726_7
-libgfortran=15.2.0=h166f726_7
-libgfortran-ng=15.2.0=h166f726_7
-libgfortran5=15.2.0=hc633d37_7
-libgl=1.7.0=h5eee18b_2
-libglib=2.84.4=h77a78f3_0
-libglvnd=1.7.0=h5eee18b_2
-libglx=1.7.0=h5eee18b_2
-libgomp=15.2.0=h4751f2c_7
-libgrpc=1.71.0=h2d74bed_0
-libhwloc=2.12.1=default_hf1bbc79_1000
-libiconv=1.16=h5eee18b_3
-libidn2=2.3.8=hf80d704_0
-libkrb5=1.21.3=h520c7b4_4
-libllvm15=15.0.7=he89c38a_4
-libnghttp2=1.67.1=h697f920_0
-libnl=3.11.0=hb25bd0a_0
-libnpp=12.3.3.100=hbdd6827_1
-libnpp-dev=12.3.3.100=hbdd6827_1
-libnsl=2.0.0=h5eee18b_0
-libnuma=2.0.19=hee96239_0
-libnvfatbin=12.8.90=hbdd6827_1
-libnvfatbin-dev=12.8.90=hbdd6827_1
-libnvjitlink=12.8.93=hbdd6827_1
-libnvjitlink-dev=12.8.93=hbdd6827_1
-libnvjpeg=12.3.5.92=hbdd6827_1
-libnvjpeg-dev=12.3.5.92=h06a4308_1
-libopengl=1.7.0=h5eee18b_2
-libopenjpeg=2.5.4=hee96239_1
-libpciaccess=0.18=h5eee18b_0
-libpng=1.6.50=h2ed474d_0
-libpq=17.6=ha51bf15_0
-libprotobuf=5.29.3=h3cdef7c_1
-libre2-11=2024.07.02=h6a678d5_0
-libsanitizer=14.3.0=hd4faa28_4
-libsodium=1.0.20=heac8642_0
-libssh2=1.11.1=h251f7ec_0
-libstdcxx=15.2.0=h39759b7_7
-libstdcxx-devel_linux-64=14.3.0=he7458c1_104
-libstdcxx-ng=15.2.0=hc03a8fd_7
-libtiff=4.7.1=h029b1ac_0
-libunistring=1.3=hb25bd0a_0
-libuuid=1.41.5=h5eee18b_0
-libwebp-base=1.6.0=hb7bb969_0
-libxcb=1.17.0=h9b100fa_0
-libxgboost=3.1.2=cuda129_h54c741a_1
-libxkbcommon=1.9.1=h69220b7_0
-libxkbfile=1.1.0=hf54ef8a_2
-libxml2=2.13.9=h2c43086_0
-libzlib=1.3.1=hb25bd0a_0
-lmdb=0.9.31=hb25bd0a_0
-lz4-c=1.9.4=h6a678d5_1
-markdown=3.8=py312h06a4308_0
-markdown-it-py=2.2.0=py312h06a4308_1
-markupsafe=3.0.2=py312h5eee18b_0
-matplotlib=3.10.6=py312h06a4308_1
-matplotlib-base=3.10.6=py312h71dd3da_1
-matplotlib-inline=0.2.1=py312h06a4308_0
-mdurl=0.1.2=py312h06a4308_0
-mesalib=25.1.5=h31e3550_0
-mistune=3.1.2=py312h06a4308_0
-mkl=2025.0.0=hacee8c2_941
-mkl-service=2.5.2=py312hacdc0fc_0
-mkl_fft=2.1.1=py312h8fe796d_0
-mkl_random=1.3.0=py312h505adc9_0
-ml_dtypes=0.5.4=py312h23c847b_0
-mpi=1.0=mpich
-mpi4py=4.0.3=py312hb6b6513_0
-mpich=4.3.2=hf345156_0
-mysql-common=9.3.0=h0021b1a_3
-mysql-libs=9.3.0=h797a5cd_3
-namex=0.1.0=py312h06a4308_0
-nbclient=0.10.2=py312h06a4308_0
-nbconvert-core=7.16.6=py312h06a4308_0
-nbformat=5.10.4=py312h06a4308_0
-nccl=2.28.9.1=h7b78073_0
-ncurses=6.5=h7934f7d_0
-nest-asyncio=1.6.0=py312h06a4308_0
-notebook=7.4.5=py312h06a4308_0
-notebook-shim=0.2.4=py312h06a4308_0
-nsight-compute=2025.1.1.2=h2a415c7_1
-nspr=4.37=h8459abe_0
-nss=3.117=h3135ca0_0
-numexpr=2.14.1=py312h41d4191_0
-numpy=2.1.3=py312h64c44e4_3
-numpy-base=2.1.3=py312he1678cf_3
-ocl-icd=2.3.3=h47b2149_0
-opencl-headers=2025.07.22=hfb20e49_0
-openldap=2.6.10=he9288cc_1
-openssl=3.6.0=h26f9b46_0
-opt_einsum=3.3.0=pyhd3eb1b0_1
-optree=0.14.1=py312hdb19cb5_0
-overrides=7.7.0=py312h06a4308_0
-packaging=25.0=py312h06a4308_1
-pandas=2.3.3=py312h23c847b_1
-pandocfilters=1.5.1=py312h06a4308_0
-parso=0.8.5=py312h06a4308_0
-pcre2=10.46=hf426167_0
-pexpect=4.9.0=py312h06a4308_1
-pillow=12.0.0=py312h3b88751_1
-pip=25.3=pyhc872135_0
-pixman=0.46.4=h7934f7d_0
-platformdirs=4.5.0=py312h06a4308_0
-prometheus_client=0.21.1=py312h06a4308_0
-prompt-toolkit=3.0.52=py312h06a4308_1
-prompt_toolkit=3.0.52=hd3eb1b0_1
-protobuf=5.29.3=py312he621ea3_0
-psutil=7.0.0=py312hee96239_1
-pthread-stubs=0.3=h0ce48e5_1
-ptyprocess=0.7.0=pyhd3eb1b0_3
-pure_eval=0.2.3=py312h06a4308_0
-py-xgboost=3.1.2=cuda129_pyha75543c_1
-pycparser=2.23=py312h06a4308_0
-pygments=2.19.2=py312h06a4308_0
-pyparsing=3.2.5=py312h06a4308_0
-pyqt=6.9.1=py312hc79087c_0
-pyqt6-sip=13.10.2=py312hee96239_0
-pysocks=1.7.1=py312h06a4308_1
-python=3.12.12=hd17a9e1_1
-python-dateutil=2.9.0post0=py312h06a4308_2
-python-fastjsonschema=2.21.2=py312h06a4308_0
-python-flatbuffers=24.3.25=py312h06a4308_0
-python-json-logger=3.2.1=py312h06a4308_0
-python-tzdata=2025.2=pyhd3eb1b0_0
-pytz=2025.2=py312h06a4308_0
-pyyaml=6.0.3=py312h591646f_0
-pyzmq=27.1.0=py312hcf8288c_1
-qtbase=6.9.2=hd13baf8_5
-qtdeclarative=6.9.2=h55666de_1
-qtsvg=6.9.2=h75a08ff_1
-qttools=6.9.2=hc856bc8_1
-qtwayland=6.9.2=h9f1b7ec_1
-qtwebchannel=6.9.2=hbdd6827_1
-qtwebsockets=6.9.2=hbdd6827_1
-rdma-core=60.0=h7354ed3_0
-re2=2024.07.02=hdb19cb5_0
-readline=8.3=hc2a1206_0
-referencing=0.37.0=py312h06a4308_0
-requests=2.32.5=py312h06a4308_1
-rfc3339-validator=0.1.4=py312h06a4308_0
-rfc3986-validator=0.1.1=py312h06a4308_0
-rich=14.2.0=py312h06a4308_0
-rpds-py=0.28.0=py312h498d7c9_0
-scikit-learn=1.7.2=py312h505adc9_0
-scipy=1.16.3=py312h33bc11c_0
-seaborn=0.13.2=py312h06a4308_3
-send2trash=1.8.2=py312h06a4308_1
-setuptools=80.9.0=py312h06a4308_0
-sip=6.12.0=py312h7934f7d_0
-six=1.17.0=py312h06a4308_0
-snappy=1.2.1=h6a678d5_0
-sniffio=1.3.1=py312h06a4308_0
-soupsieve=2.5=py312h06a4308_0
-spirv-tools=2025.1=hdb19cb5_0
-sqlite=3.51.0=h2a70700_0
-stack_data=0.6.3=py312h06a4308_0
-sysroot_linux-64=2.28=h3108a97_1
-tbb=2022.3.0=h698db13_0
-tbb-devel=2022.3.0=h698db13_0
-tensorboard=2.19.0=py312h06a4308_0
-tensorboard-data-server=0.7.0=py312h52d8a92_1
-tensorflow=2.19.1=cuda124py312ha1f05a4_200
-tensorflow-base=2.19.1=cuda124py312hdf23b1a_200
-tensorflow-gpu=2.19.1=cuda124py312hd65659d_200
-termcolor=3.2.0=py312h06a4308_0
-terminado=0.18.1=py312h06a4308_0
-threadpoolctl=3.5.0=py312he106c6f_0
-tinycss2=1.4.0=py312h06a4308_0
-tk=8.6.15=h54e0aa7_0
-tornado=6.5.1=py312h5eee18b_0
-traitlets=5.14.3=py312h06a4308_0
-typing-extensions=4.15.0=py312h06a4308_0
-typing_extensions=4.15.0=py312h06a4308_0
-tzdata=2025b=h04d1e81_0
-urllib3=2.5.0=py312h06a4308_0
-wayland=1.24.0=hdac8c69_0
-wcwidth=0.2.13=py312h06a4308_0
-webencodings=0.5.1=py312h06a4308_2
-websocket-client=1.8.0=py312h06a4308_0
-werkzeug=3.1.3=py312h06a4308_0
-wheel=0.45.1=py312h06a4308_0
-wrapt=2.0.1=py312h47b2149_0
-xcb-util=0.4.1=h5eee18b_2
-xcb-util-cursor=0.1.5=h5eee18b_0
-xcb-util-image=0.4.0=h5eee18b_2
-xcb-util-keysyms=0.4.1=h5eee18b_0
-xcb-util-renderutil=0.3.10=h5eee18b_0
-xcb-util-wm=0.4.2=h5eee18b_0
-xgboost=3.1.2=cuda129_pyh5c66634_1
-xkeyboard-config=2.44=h5eee18b_0
-xorg-libice=1.1.2=h9b100fa_0
-xorg-libsm=1.2.6=h9b100fa_0
-xorg-libx11=1.8.12=h9b100fa_1
-xorg-libxau=1.0.12=h9b100fa_0
-xorg-libxcomposite=0.4.6=h9b100fa_2
-xorg-libxdamage=1.1.6=h9b100fa_0
-xorg-libxdmcp=1.1.5=h9b100fa_0
-xorg-libxext=1.3.6=h9b100fa_0
-xorg-libxfixes=6.0.1=h9b100fa_0
-xorg-libxi=1.8.2=h9b100fa_0
-xorg-libxrandr=1.5.4=h9b100fa_0
-xorg-libxrender=0.9.12=h9b100fa_0
-xorg-libxshmfence=1.3.3=h9b100fa_0
-xorg-libxtst=1.2.5=h9b100fa_3
-xorg-libxxf86vm=1.1.6=h9b100fa_0
-xorg-xorgproto=2024.1=h5eee18b_1
-xz=5.6.4=h5eee18b_1
-yaml=0.2.5=h7b6447c_0
-zeromq=4.3.5=hb0a5e54_1
-zlib=1.3.1=hb25bd0a_0
-zstd=1.5.7=h11fc155_0
+absl-py @ file:///croot/absl-py_1714140470852/work
+anyio @ file:///home/task_175862178814400/conda-bld/anyio_1758622418219/work
+argon2-cffi @ file:///opt/conda/conda-bld/argon2-cffi_1645000214183/work
+argon2-cffi-bindings @ file:///home/task_175792493682486/conda-bld/argon2-cffi-bindings_1757924953532/work
+asttokens @ file:///croot/asttokens_1743630435401/work
+astunparse==1.6.3
+async-lru @ file:///home/task_176112146602474/conda-bld/async-lru_1761121515285/work
+attrs @ file:///home/task_176235647440041/conda-bld/attrs_1762356877723/work
+babel @ file:///home/task_176415923916162/conda-bld/babel_1764159289565/work
+beautifulsoup4 @ file:///home/task_176415931387266/conda-bld/beautifulsoup4-split_1764159330318/work
+bleach @ file:///home/task_176415343735854/conda-bld/bleach_1764153571540/work
+Bottleneck @ file:///home/task_176193794916414/conda-bld/bottleneck_1761937997056/work
+brotlicffi @ file:///home/task_176295012249926/conda-bld/brotlicffi_1762950228950/work
+certifi @ file:///home/task_176313480683104/conda-bld/certifi_1763135330277/work/certifi
+cffi @ file:///home/task_176183215096628/conda-bld/cffi_1761832773152/work
+charset-normalizer @ file:///home/task_176174481308776/conda-bld/charset-normalizer_1761744826568/work
+comm @ file:///home/task_176311912503377/conda-bld/comm_1763119154572/work
+contourpy @ file:///home/task_176364358398678/conda-bld/contourpy_1763643923238/work
+cycler @ file:///tmp/build/80754af9/cycler_1637851556182/work
+debugpy @ file:///home/task_176242086745011/conda-bld/debugpy_1762421636577/work
+decorator @ file:///home/task_175734099691499/conda-bld/decorator_1757341236139/work
+defusedxml @ file:///tmp/build/80754af9/defusedxml_1615228127516/work
+executing @ file:///home/task_175706097783255/conda-bld/executing_1757061230504/work
+fastjsonschema @ file:///home/task_176371856301416/conda-bld/python-fastjsonschema_1763718583388/work
+flatbuffers @ file:///croot/python-flatbuffers_1722369094438/work
+fonttools @ file:///home/task_175975467226191/conda-bld/fonttools_1759754871865/work
+gast @ file:///croot/gast_1752670701094/work
+google-pasta @ file:///Users/ktietz/demo/mc3/conda-bld/google-pasta_1630577991354/work
+grpcio @ file:///croot/grpc-split_1742490263735/work
+h11 @ file:///home/task_176193127072780/conda-bld/h11_1761931281921/work
+h5py @ file:///home/task_176399671633114/conda-bld/h5py_1763997338874/work
+html5lib @ file:///Users/ktietz/demo/mc3/conda-bld/html5lib_1629144453894/work
+httpcore @ file:///croot/httpcore_1748526048470/work
+httpx @ file:///home/task_176044736830261/conda-bld/httpx_1760447380560/work
+idna @ file:///home/task_176191177554882/conda-bld/idna_1761911981359/work
+ipykernel @ file:///home/task_176294602487836/conda-bld/ipykernel_1762946074244/work
+ipython @ file:///home/task_176278907235969/conda-bld/ipython_1762789338226/work
+ipython_pygments_lexers @ file:///croot/ipython_pygments_lexers_1744753235686/work
+jedi @ file:///croot/jedi_1733987392413/work
+Jinja2 @ file:///croot/jinja2_1741710844255/work
+joblib @ file:///home/task_175792628649810/conda-bld/joblib_1757926345604/work
+json5 @ file:///home/task_176371846916870/conda-bld/json5_1763718481225/work
+jsonschema @ file:///home/task_176245919820156/conda-bld/jsonschema_1762459245784/work
+jsonschema-specifications @ file:///home/task_176278841581006/conda-bld/jsonschema-specifications_1762788429133/work
+jupyter-events @ file:///croot/jupyter_events_1741184577592/work
+jupyter-lsp @ file:///croot/jupyter-lsp-meta_1745827015155/work
+jupyter_client @ file:///home/task_176294303581930/conda-bld/jupyter_client_1762943085155/work
+jupyter_core @ file:///croot/jupyter_core_1751991368470/work
+jupyter_server @ file:///croot/jupyter_server_1751996616172/work
+jupyter_server_terminals @ file:///croot/jupyter_server_terminals_1744706698694/work
+jupyterlab @ file:///home/task_175812492043299/conda-bld/jupyterlab_1758124978696/work
+jupyterlab_pygments @ file:///croot/jupyterlab_pygments_1741124142640/work
+jupyterlab_server @ file:///home/task_176175084635564/conda-bld/jupyterlab_server_1761751424082/work
+keras @ file:///croot/keras_1755876389413/work
+kiwisolver @ file:///home/task_176415927184728/conda-bld/kiwisolver_1764159298260/work
+Markdown @ file:///croot/markdown_1746114451035/work
+markdown-it-py @ file:///work/perseverance-python-buildout/croot/markdown-it-py_1698846045803/work
+MarkupSafe @ file:///croot/markupsafe_1738584038848/work
+matplotlib==3.10.6
+matplotlib-inline @ file:///home/task_176277916602646/conda-bld/matplotlib-inline_1762779180318/work
+mdurl @ file:///home/task_175855214286592/conda-bld/mdurl_1758552159735/work
+mistune @ file:///croot/mistune_1741124011532/work
+mkl-service==2.5.2
+mkl_fft @ file:///home/task_176159252635933/conda-bld/mkl_fft_1761592902019/work
+mkl_random @ file:///home/task_176159299715632/conda-bld/mkl_random_1761593011445/work
+ml_dtypes @ file:///home/task_176348072237229/conda-bld/ml_dtypes_1763480768874/work
+mpi4py @ file:///croot/mpi4py_1749458488241/work
+namex @ file:///croot/namex_1755731408686/work
+nbclient @ file:///croot/nbclient_1741123995822/work
+nbconvert @ file:///croot/nbconvert-meta_1741184653315/work
+nbformat @ file:///croot/nbformat_1728049424075/work
+nest-asyncio @ file:///croot/nest-asyncio_1708532673751/work
+notebook @ file:///croot/notebook_1756709302552/work
+notebook_shim @ file:///croot/notebook-shim_1741707758683/work
+numexpr @ file:///home/task_176216555051259/conda-bld/numexpr_1762165561927/work
+numpy @ file:///home/task_176192140800051/conda-bld/numpy_and_numpy_base_1761922127995/work/dist/numpy-2.1.3-cp312-cp312-linux_x86_64.whl#sha256=0b0f7d4fe15d5c7099352b754d6ed88639f8d88833cd4285c0359e617264219c
+opt-einsum @ file:///tmp/build/80754af9/opt_einsum_1621500238896/work
+optree @ file:///croot/optree_1742210181724/work
+overrides @ file:///home/task_176234907867157/conda-bld/overrides_1762349090918/work
+packaging @ file:///home/task_176104874243446/conda-bld/packaging_1761049080023/work
+pandas @ file:///home/task_176233227348745/conda-bld/pandas_1762332326353/work/dist/pandas-2.3.3-cp312-cp312-linux_x86_64.whl#sha256=0864c010797a6bd32dd751b2e8470cd1061bae036d65da48dc69a4606b4674eb
+pandocfilters @ file:///home/task_175697769885483/conda-bld/pandocfilters_1756977745951/work
+parso @ file:///home/task_176278181429383/conda-bld/parso_1762781859742/work
+pexpect @ file:///home/task_176253513024890/conda-bld/pexpect_1762535937809/work
+pillow @ file:///home/task_176252779265478/conda-bld/pillow_1762528238248/work
+platformdirs @ file:///home/task_176235638281825/conda-bld/platformdirs_1762356487196/work
+prometheus_client @ file:///croot/prometheus_client_1744271615306/work
+prompt_toolkit @ file:///home/task_176174483920045/conda-bld/prompt-toolkit_1761744853185/work
+protobuf @ file:///croot/protobuf_1742419705443/work/bazel-bin/python/dist/protobuf-5.29.3-cp312-abi3-linux_x86_64.whl#sha256=b288453436273a46653983ade721c0c62cfa5ef6c012b110674c369d25536d88
+psutil @ file:///home/task_176189642211680/conda-bld/psutil_1761896463664/work
+ptyprocess @ file:///opt/miniconda3/conda-bld/ptyprocess_1762424170819/work/dist/ptyprocess-0.7.0-py2.py3-none-any.whl#sha256=3470be7f810474c8a2ecfcd6e02acc6aea8483ab595417fa4e336362a349933e
+pure_eval @ file:///home/task_175706684826776/conda-bld/pure_eval_1757067049051/work
+pycparser @ file:///home/task_175749564075091/conda-bld/pycparser_1757496039511/work
+Pygments @ file:///home/task_176243120367123/conda-bld/pygments_1762431407417/work
+pyparsing @ file:///home/task_176397389694487/conda-bld/pyparsing_1763973908808/work
+PyQt6==6.9.1
+PyQt6_sip @ file:///home/task_175751008914507/conda-bld/pyqt-split_1757511022708/work/pyqt_sip
+PySocks @ file:///home/task_176175225699803/conda-bld/pysocks_1761753009944/work
+python-dateutil @ file:///croot/python-dateutil_1716495738603/work
+python-json-logger @ file:///croot/python-json-logger_1734370021104/work
+pytz @ file:///croot/pytz_1752135852232/work
+PyYAML @ file:///home/task_176346544403961/conda-bld/pyyaml_1763465494824/work
+pyzmq @ file:///home/task_176237559504765/conda-bld/pyzmq_1762375608075/work
+referencing @ file:///home/task_176253675477096/conda-bld/referencing_1762536887597/work
+requests @ file:///home/task_176235960792214/conda-bld/requests_1762359619036/work
+rfc3339-validator @ file:///work/perseverance-python-buildout/croot/rfc3339-validator_1698873973408/work
+rfc3986-validator @ file:///work/perseverance-python-buildout/croot/rfc3986-validator_1698874010100/work
+rich @ file:///home/task_176037557748473/conda-bld/rich_1760375635468/work
+rpds-py @ file:///home/task_176236637726140/conda-bld/rpds-py_1762366483045/work
+scikit-learn @ file:///home/task_175861954172863/conda-bld/scikit-learn_1758619602990/work
+scipy @ file:///home/task_176219484270049/conda-bld/scipy_1762194892104/work/dist/scipy-1.16.3-cp312-cp312-linux_x86_64.whl#sha256=59a0bb6e4cdbb6979d88d02b615bb827810320d28ef8363904c60707a8f8b69b
+seaborn @ file:///croot/seaborn_1749110291192/work
+Send2Trash @ file:///croot/send2trash_1736540790175/work
+setuptools==80.9.0
+sip @ file:///croot/sip_1756223371714/work
+six @ file:///croot/six_1744271502820/work
+sniffio @ file:///home/task_176432905353501/conda-bld/sniffio_1764329151381/work
+soupsieve @ file:///work/perseverance-python-buildout/croot/soupsieve_1698866207280/work
+stack_data @ file:///home/task_175706679004827/conda-bld/stack_data_1757067036633/work
+tensorboard @ file:///croot/tensorboard_1742506702034/work/tensorboard-2.19.0-py3-none-any.whl#sha256=5e71b98663a641a7ce8a6e70b0be8e1a4c0c45d48760b076383ac4755c35b9a0
+tensorboard_data_server @ file:///croot/tensorboard-data-server_1724172556187/work/tensorboard_data_server-0.7.0-py3-none-manylinux2014_x86_64.whl#sha256=162df89696269a70a88358ad14c08b73a057ccde1ec28f3dd314ca4fc4fd9ce4
+tensorflow @ file:///tensor_gpu_c/tensorflow-split_1759935598187/work/tensorflow_pkg/tensorflow-2.19.1-cp312-cp312-linux_x86_64.whl#sha256=9c44f612d3b53b925cecd2e9cf1eb87a7e506856b1bd43b6204a3382bb2c7392
+termcolor @ file:///home/task_176243086400836/conda-bld/termcolor_1762431134131/work
+terminado @ file:///home/task_175793482296888/conda-bld/terminado_1757934840133/work
+threadpoolctl @ file:///croot/threadpoolctl_1719407800858/work
+tinycss2 @ file:///croot/tinycss2_1738337643607/work
+tornado @ file:///croot/tornado_1748956929273/work
+traitlets @ file:///croot/traitlets_1718227057033/work
+typing_extensions @ file:///croot/typing_extensions_1756280817316/work
+tzdata @ file:///croot/python-tzdata_1746123641790/work
+urllib3 @ file:///croot/urllib3_1750775463400/work
+wcwidth @ file:///croot/wcwidth_1750352883074/work
+webencodings @ file:///work/perseverance-python-buildout/croot/webencodings_1698866454420/work
+websocket-client @ file:///croot/websocket-client_1715878298792/work
+Werkzeug @ file:///croot/werkzeug_1737448706492/work
+wheel==0.45.1
+wrapt @ file:///home/task_176424372568482/conda-bld/wrapt_1764243769749/work
+xgboost @ file:///home/conda/feedstock_root/build_artifacts/xgboost-split_1764148514279/work/python-package
